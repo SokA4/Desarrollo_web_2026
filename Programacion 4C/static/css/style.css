@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+.container {
+    margin: 0 auto;
+    width: 1000px;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.caja_gris {
+    background-color: rgb(122, 122, 122);
+    height: 500px;
+    width: 770px;
+}
+
+.caja_adentro {
+    width: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.website_title {
+    background-color: darkgreen;
+    height: 60px;
+    width: 750px;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.website_title h1 {
+    color: aliceblue;
+}
+
+
+.caja_azul {
+    background-color: blue;
+    height: 410px;
+    width: 200px;
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja_azul button {
+    margin: 5px;
+}
+
+.botones {
+    margin-top: 20px;
+    margin-left: 14px;
+    margin-right: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja_roja {
+    background-color: red;
+    height: 250px;
+    width: 600px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.caja_amarilla {
+    background-color: yellow;
+    height: 150px;
+    width: 200px;
+    display: flex;
+    margin: 20px;
+}
+
+.adentro_caja{
+    display: flex;
+    justify-content: space-between;
+}
+
+.caja_violeta{
+    background-color: blueviolet;
+    height: 50px;
+    width: 560px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.caja_dentro_violeta{
+    display: flex;
+    justify-content: center;
+}
+
+.lineas_grises{
+    background-color: rgb(184, 184, 184);
+    width: 580px;
+    height: 10px;
+}
+
+.lineas_grises2{
+    background-color: rgb(184, 184, 184);
+    width: 500px;
+    height: 10px;
+}
+
+.parte_abajo{
+    display: flex;
+    justify-content: space-between;
+}
+
+.caja_interior{
+    display: flex;
+    flex-direction: column;
+}
+
+.caja_lineas{
+    margin: 20px;
+}
+
+.lineas_grises{
+margin-bottom: 10px;
+}
+.lineas_grises2{
+margin-bottom: 10px;
+}
